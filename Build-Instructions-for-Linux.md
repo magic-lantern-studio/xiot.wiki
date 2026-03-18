@@ -85,8 +85,16 @@ make install
 
 # Generate API Documentation
 
-To generate the HTML documentation for __xiot__, you need to add the ****BUILD_XIOT_DOCS**** macro when running CMake. For example:
+To generate the HTML documentation for _xiot_, you need to add the ****BUILD_XIOT_DOCS**** macro when running CMake. For example:
 
 `````
 cmake -Hxiot -Bxiot_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DBUILD_XIOT_DOCS=ON
 `````
+Then use the doc target to generate API documentation:
+
+`````
+cd xiot_build
+make doc
+`````
+
+The generated documentation will be located in the new _doc/html_ directory.
