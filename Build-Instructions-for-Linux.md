@@ -2,9 +2,11 @@ This page describes how to build xiot for the Ubuntu 24.04 LTS 64-bit Linux plat
 
 # Dependencies
 
+The xiot support library for X3D file parsing requires a third-party XML library and zlib compression library to build.
+
 ## XML Parser
 
-XIOT requires XercesC or Expat XML parser. You can choose your favorite XML parser using the **XML_PARSER_SELECTION** option for CMake.
+_xiot_ requires XercesC or the Expat XML parser. You can choose your favorite XML parser using the **XML_PARSER_SELECTION** option for CMake.
 
 ### Xerces C Library Dependency
 
