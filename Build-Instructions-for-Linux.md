@@ -13,7 +13,7 @@ sudo apt install libxerces-c-dev
 Retrieve the source code from Github xiot repository.
 
 `````
-$ git clone https://github.com/magic-lantern-studio/xiot.git
+git clone https://github.com/magic-lantern-studio/xiot.git
 `````
 
 # Create Build Environment
@@ -23,7 +23,7 @@ Use cmake to generate a build environment with Unix Makefiles.
 The following should be run in a MSYS2 terminal:
 
 `````
-$ cmake -Hxiot -Bxiot_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release
+cmake -Hxiot -Bxiot_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release
 `````
 
 This will create a _xiot_build_ directory containing the build Makefile hierarchy.
@@ -36,6 +36,22 @@ This will create a _xiot_build_ directory containing the build Makefile hierarch
 To build the source code, do:
 
 `````
-$ cd xiot_build
-$ make
+cd xiot_build
+make
 `````
+This will build the following artifacts:
+
+`````
+$ tree bin
+[Mar 18 11:38]  bin
+├── [Mar 18 11:38]  createEventLog
+├── [Mar 18 11:37]  ioTest
+├── [Mar 18 11:37]  libopenFI.a
+├── [Mar 18 11:37]  libxiot.a
+├── [Mar 18 11:37]  parserPerformance
+├── [Mar 18 11:37]  shapeCounter
+├── [Mar 18 11:37]  simpleTest
+├── [Mar 18 11:37]  sourceGenerator
+└── [Mar 18 11:37]  x3db2x3d
+`````
+
