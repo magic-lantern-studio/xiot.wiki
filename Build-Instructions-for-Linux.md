@@ -23,7 +23,7 @@ sudo apt install libxerces-c-dev
 Retrieve the source code from Github _xiot_ repository.
 
 `````
-git clone https://github.com/magic-lantern-studio/xiot.git
+git clone --branch magiclantern https://github.com/magic-lantern-studio/xiot.git
 `````
 
 # Create Build Environment
