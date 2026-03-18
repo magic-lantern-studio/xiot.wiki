@@ -2,7 +2,13 @@ This page describes how to build xiot for the Ubuntu 24.04 LTS 64-bit Linux plat
 
 # Dependencies
 
- * libxerces-c-dev - Default XML parser
+## XML Parser
+
+XIOT requires XercesC or Expat XML parser. You can choose your favorite XML parser using the **XML_PARSER_SELECTION** option for CMake.
+
+### Xerces C Library Dependency
+
+The default XML parser is Xerces. You will need to install the development library, _libxerces-c-dev_ if you choose the default XML parser.
 
 `````
 sudo apt install libxerces-c-dev
