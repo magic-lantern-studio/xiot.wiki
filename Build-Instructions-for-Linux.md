@@ -6,6 +6,12 @@ TBD
 
 # Download the Source
 
+Retrieve the source code from Github xiot repository.
+
+`````
+$ git clone https://github.com/magic-lantern-studio/xiot.git
+`````
+
 # Create Build Environment
 
 Use cmake to generate a build environment with Unix Makefiles.
@@ -20,3 +26,12 @@ This will create a xiot_build directory containing the build Makefile hierarchy.
 
 >[!Note]
 > To make a Debug version of the build, use -DCMAKE_BUILD_TYPE=Debug
+
+# Build the Software
+
+To build the source code, do:
+
+`````
+$ cd xiot_build
+$ make
+`````
