@@ -9,7 +9,7 @@ where **libxiot.a** is an open source, generic C++ toolkit to import and export 
 
 # Wizzer Works Offering
 
-This project was created to provide a working version of _xiot_ that is compatible with the Wizzer Works Magic Lantern project. It is also being used for the Coin X3D implementation [coin 4.0.0 hosted on Github](https://github.com/coin3d/coin).
+This project was created to provide a working version of _xiot_ that is compatible with the Wizzer Works Magic Lantern project. It is also being used for the Coin X3D implementation, see [coin 4.0.0 hosted on Github](https://github.com/coin3d/coin).
 
 This version of _xiot_ should work independently of Magic Lantern and may be used for projects that are not related to the Wizzer Works technology. The **master** branch is the original source obtained from the [Github web site](https://github.com/Supporting/xiot). The **magiclantern** branch contains the modifications made to support Magic Lantern.
 
