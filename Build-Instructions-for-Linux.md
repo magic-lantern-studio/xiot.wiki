@@ -22,7 +22,7 @@ The following should be run in a MSYS2 terminal:
 $ cmake -Hxiot -Bxiot_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release
 `````
 
-This will create a xiot_build directory containing the build Makefile hierarchy.
+This will create a _xiot_build_ directory containing the build Makefile hierarchy.
 
 >[!Note]
 > To make a Debug version of the build, use -DCMAKE_BUILD_TYPE=Debug
