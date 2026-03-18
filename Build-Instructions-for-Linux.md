@@ -18,6 +18,16 @@ The default XML parser is Xerces. You will need to install the development libra
 sudo apt install libxerces-c-dev
 `````
 
+## Documentation
+
+### Latex Support
+
+To support latex documentation, you will need to install the folling:
+
+`````
+sudo apt install texlive-latex-recommended
+`````
+
 # Download the Source
 
 Retrieve the source code from Github _xiot_ repository.
@@ -73,3 +83,10 @@ To install the library, header files and documentation, do the following:
 make install
 `````
 
+# Generate API Documentation
+
+To generate the HTML documentation for __xiot__, you need to add the ****BUILD_XIOT_DOCS**** macro when running CMake. For example:
+
+`````
+cmake -Hxiot -Bxiot_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DBUILD_XIOT_DOCS=ON
+`````
