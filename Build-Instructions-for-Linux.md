@@ -1,16 +1,18 @@
-This page describes how to build xiot for the Ubuntu 24.04 LTS 64-bit Linux platform. These instructions use the CMake build environment.
+This page describes how to build _xiot_ for the Ubuntu 24.04 LTS 64-bit Linux platform. These instructions use the CMake build environment.
 
 # Dependencies
 
-The xiot support library for X3D file parsing requires a third-party XML library and zlib compression library to build.
+The _xiot_ support library for X3D file parsing requires a third-party XML library and zlib compression library to build.
 
 ## XML Parser
 
 _xiot_ requires XercesC or the Expat XML parser. You can choose your favorite XML parser using the **XML_PARSER_SELECTION** option for CMake.
 
+Information on the Apache XML parser, Xerces, can be found at https://xerces.apache.org/xerces-c/.
+
 ### Xerces C Library Dependency
 
-The default XML parser is Xerces. You will need to install the development library, _libxerces-c-dev_ if you choose the default XML parser.
+The default XML parser is Xerces. You will need to install the development library, _libxerces-c-dev_ if you choose this default XML parser.
 
 `````
 sudo apt install libxerces-c-dev
