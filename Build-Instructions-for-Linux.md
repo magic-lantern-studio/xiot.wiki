@@ -18,6 +18,5 @@ $ cmake -Hxiot -Bxiot_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release
 
 This will create a xiot_build directory containing the build Makefile hierarchy.
 
-Note
-
-To make a Debug version of the build, use -DCMAKE_BUILD_TYPE=Debug
+>[!Note]
+> To make a Debug version of the build, use -DCMAKE_BUILD_TYPE=Debug
