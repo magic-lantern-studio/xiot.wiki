@@ -10,7 +10,7 @@ sudo apt install libxerces-c-dev
 
 # Download the Source
 
-Retrieve the source code from Github xiot repository.
+Retrieve the source code from Github _xiot_ repository.
 
 `````
 git clone https://github.com/magic-lantern-studio/xiot.git
@@ -53,5 +53,13 @@ $ tree bin
 ├── [Mar 18 11:37]  simpleTest
 ├── [Mar 18 11:37]  sourceGenerator
 └── [Mar 18 11:37]  x3db2x3d
+`````
+
+# Install Libraries
+
+To install the library, header files and documentation, do the following:
+
+`````
+make install
 `````
 
