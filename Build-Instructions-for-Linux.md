@@ -2,7 +2,11 @@ This page describes how to build xiot for the Ubuntu 24.04 LTS 64-bit Linux plat
 
 # Dependencies
 
-TBD
+ * libxerces-c-dev - Default XML parser
+
+`````
+sudo apt install libxerces-c-dev
+`````
 
 # Download the Source
 
