@@ -1,5 +1,10 @@
 This page describes how to build _xiot_ for the Ubuntu 24.04 LTS 64-bit Linux platform. These instructions use the CMake build environment.
 
+## Table of Contents
+
+[Dependencies](#dependencies)
+  [XML Parser](#xml-parser)
+
 # Dependencies
 
 The _xiot_ support library for X3D file parsing requires a third-party XML library and zlib compression library to build.
