@@ -2,10 +2,36 @@ This page describes how to build _xiot_ for the Windows 11 platform. These instr
 
 ## Table of Contents
 
+* [Dependencies](#dependencies)
+  * [MSYS2 Build Dependencies](#msys2-build-dependencies)
+    * [Install MSYS2 Toolchain](#install-msys3-toolchain)
+    * [Install Dependent Tools and Libraries](#install-dependenct-tools-and-libraries)
 * [Download the Source](#download-the-source)
 * [Create Build Environment](#build-the-environment)
   * [Visual Studio Environment](#visual-studio-environment)
   * [MSYS2 Environment](#msys2-environment)
+
+# Dependencies
+
+## MSYS2 Build Dependencies
+
+### Install MSYS2 Toolchain
+
+Retrieve the msys2-x86_64-20251213.exe installer from the [MSYS2 Installer](https://www.msys2.org/docs/installer/) web site.
+
+Using this executable, install the toolchain in C:\msys64.
+
+### Install Dependent Tools and Libraries
+
+Use the MSYS2 _pacman_ tool to install the dependent tools and libraries. Use the "pacman -S <package>" command inside the MSYS2 terminal to install what you need for development.
+
+The following packages should be installed:
+
+`````
+pacman -S --needed base-devel mingw-w64-ucrt-x86_64-toolchain
+pacman -S mingw-w64-ucrt-x86_64-cmake
+pacman -S mingw-w64-ucrt-x86_64-doxygen
+`````
 
 # Download the Source
 
