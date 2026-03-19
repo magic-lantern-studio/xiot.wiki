@@ -2,7 +2,7 @@ This page describes how to build xiot for the Windows 11 platform. These instruc
 
 # Visual Studio Environment
 
-Use _cmake _to generate a build environment with Visual Studio solutions and projects.
+Use _cmake_ to generate a build environment with Visual Studio solutions and projects.
 
 The following should be run in a Microsoft cmd.exe terminal:
 
