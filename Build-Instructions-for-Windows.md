@@ -1,6 +1,14 @@
 This page describes how to build _xiot_ for the Windows 11 platform. These instructions use the CMake build environment.
 
-# Run CMake
+# Download the Source
+
+Retrieve the source code from Github _xiot_ repository.
+
+`````
+git clone --branch magiclantern https://github.com/magic-lantern-studio/xiot.git
+`````
+
+# Create Build Environment
 
 First generate the build environment using _cmake_.
 
