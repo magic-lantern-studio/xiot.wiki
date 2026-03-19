@@ -1,6 +1,10 @@
-This page describes how to build xiot for the Windows 11 platform. These instructions use the CMake build environment.
+This page describes how to build _xiot_ for the Windows 11 platform. These instructions use the CMake build environment.
 
-# Visual Studio Environment
+# Run CMake
+
+First generate the build environment using _cmake_.
+
+## Visual Studio Environment
 
 Use _cmake_ to generate a build environment with Visual Studio solutions and projects.
 
@@ -14,7 +18,7 @@ This will create a _xiot_build_ directory containing the build Visual Studio hie
 >[!Note]
 > To make a Debug version of the build, use -DCMAKE_BUILD_TYPE=Debug
 
-# MSYS2 Environment
+## MSYS2 Environment
 
 Use _cmake_ to generate a build environment with MYSYS2 Makefiles.
 
