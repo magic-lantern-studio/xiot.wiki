@@ -14,7 +14,7 @@ This project was created to provide a working version of _xiot_ that is compatib
 This version of _xiot_ should work independently of Magic Lantern and may be used for projects that are not related to the Wizzer Works technology. The **master** branch is the original source obtained from the [Github web site](https://github.com/Supporting/xiot). The **magiclantern** branch contains the modifications made to support Magic Lantern.
 
 >[!Note]
-> The master branch is no longer buildable on current CMake versions. Use the magiclantern branch to obtain buildable contributions.
+> The **master** branch is no longer buildable on current CMake versions. Use the **magiclantern** branch to obtain buildable contributions.
 
 # License Terms
 
