@@ -31,6 +31,8 @@ The following packages should be installed:
 pacman -S --needed base-devel mingw-w64-ucrt-x86_64-toolchain
 pacman -S mingw-w64-ucrt-x86_64-cmake
 pacman -S mingw-w64-ucrt-x86_64-doxygen
+pacman -S mingw-w64-ucrt-x86_64-zlib
+pacman -S mingw-w64-ucrt-x86_64-xerces
 `````
 
 # Download the Source
