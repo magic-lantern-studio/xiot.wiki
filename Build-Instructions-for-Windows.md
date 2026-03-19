@@ -7,7 +7,7 @@ This page describes how to build _xiot_ for the Windows 11 platform. These instr
     * [Install MSYS2 Toolchain](#install-msys2-toolchain)
     * [Install Dependent Tools and Libraries](#install-dependent-tools-and-libraries)
 * [Download the Source](#download-the-source)
-* [Create Build Environment](#build-the-environment)
+* [Create Build Environment](#create-build-environment)
   * [Visual Studio Environment](#visual-studio-environment)
   * [MSYS2 Environment](#msys2-environment)
 
