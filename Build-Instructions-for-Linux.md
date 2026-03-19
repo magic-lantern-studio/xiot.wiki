@@ -4,7 +4,10 @@ This page describes how to build _xiot_ for the Ubuntu 24.04 LTS 64-bit Linux pl
 
 * [Dependencies](#dependencies)
   * [XML Parser](#xml-parser)
-    * [Xerces C Library Dependency](#xerces-c-librarydependency)
+    * [Xerces C Library Dependency](#xerces-c-library-dependency)
+  * [Documentaton](#documentation)
+    * [Latex Support](#latex-support)
+* [Download the Source](#download-the-source)
 
 # Dependencies
 
